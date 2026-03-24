@@ -1,0 +1,66 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:sys="clr-namespace:System;assembly=mscorlib">
+
+    <!-- Sidebar -->
+    <sys:String x:Key="Str_NewChat">New Chat</sys:String>
+    <sys:String x:Key="Str_ModifiedFiles">Modified Files</sys:String>
+
+    <!-- Empty state -->
+    <sys:String x:Key="Str_StartNewChat">Start a new conversation</sys:String>
+
+    <!-- Session context menu -->
+    <sys:String x:Key="Str_Rename">Rename</sys:String>
+    <sys:String x:Key="Str_Delete">Delete</sys:String>
+
+    <!-- Message actions -->
+    <sys:String x:Key="Str_EditMessage">Edit message</sys:String>
+    <sys:String x:Key="Str_Copy">Copy</sys:String>
+    <sys:String x:Key="Str_Cancel">Cancel</sys:String>
+    <sys:String x:Key="Str_Send">Send</sys:String>
+
+    <!-- Debug console -->
+    <sys:String x:Key="Str_DebugConsole">DEBUG CONSOLE</sys:String>
+    <sys:String x:Key="Str_Clear">Clear</sys:String>
+
+    <!-- Status -->
+    <sys:String x:Key="Str_Ready">Ready</sys:String>
+    <sys:String x:Key="Str_Responding">Responding…</sys:String>
+    <sys:String x:Key="Str_Thinking">Thinking…</sys:String>
+    <sys:String x:Key="Str_Stopped">Stopped</sys:String>
+    <sys:String x:Key="Str_Error">Error</sys:String>
+    <sys:String x:Key="Str_SessionStarted">Session started</sys:String>
+
+    <!-- Input area -->
+    <sys:String x:Key="Str_FolderTooltip">Select working folder</sys:String>
+    <sys:String x:Key="Str_StopTooltip">Stop response</sys:String>
+    <sys:String x:Key="Str_FolderNotSelected">No folder selected</sys:String>
+
+    <!-- Settings window -->
+    <sys:String x:Key="Str_Settings">Settings</sys:String>
+    <sys:String x:Key="Str_Save">Save</sys:String>
+    <sys:String x:Key="Str_Browse">Browse</sys:String>
+
+    <!-- Settings > User panel -->
+    <sys:String x:Key="Str_ClaudeCliPath">Claude CLI Path</sys:String>
+    <sys:String x:Key="Str_ClaudePathHint">Path to the claude executable (default: claude)</sys:String>
+    <sys:String x:Key="Str_DefaultWorkDir">Default Working Folder</sys:String>
+    <sys:String x:Key="Str_DefaultWorkDirHint">Default folder used when starting a new chat</sys:String>
+    <sys:String x:Key="Str_LoginStatus">Login Status</sys:String>
+    <sys:String x:Key="Str_Logout">Logout</sys:String>
+    <sys:String x:Key="Str_Authenticated">Authenticated</sys:String>
+    <sys:String x:Key="Str_NotAuthenticated">Not authenticated</sys:String>
+    <sys:String x:Key="Str_LogoutConfirmTitle">Logout</sys:String>
+    <sys:String x:Key="Str_LogoutConfirmMsg">You will need to log in again on next launch.&#x0a;Continue?</sys:String>
+    <sys:String x:Key="Str_DeleteChatTitle">Delete Chat</sys:String>
+    <sys:String x:Key="Str_DeleteChatMsg">Delete '{0}'?&#x0a;This action cannot be undone.</sys:String>
+
+    <!-- Settings > Language panel -->
+    <sys:String x:Key="Str_UiLanguage">UI Language</sys:String>
+    <sys:String x:Key="Str_AppliedImmediately">Applied immediately</sys:String>
+    <sys:String x:Key="Str_ChatFontSize">Chat Font Size</sys:String>
+    <sys:String x:Key="Str_ChatFontSizeHint">Default font size for chat messages</sys:String>
+    <sys:String x:Key="Str_Font">Font</sys:String>
+    <sys:String x:Key="Str_FontHint">Font used for chat and code display</sys:String>
+
+</ResourceDictionary>

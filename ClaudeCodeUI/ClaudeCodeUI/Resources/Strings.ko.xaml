@@ -1,0 +1,66 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:sys="clr-namespace:System;assembly=mscorlib">
+
+    <!-- 사이드바 -->
+    <sys:String x:Key="Str_NewChat">새 대화</sys:String>
+    <sys:String x:Key="Str_ModifiedFiles">변경 파일</sys:String>
+
+    <!-- 빈 상태 -->
+    <sys:String x:Key="Str_StartNewChat">새 대화를 시작하세요</sys:String>
+
+    <!-- 세션 컨텍스트 메뉴 -->
+    <sys:String x:Key="Str_Rename">이름 변경</sys:String>
+    <sys:String x:Key="Str_Delete">삭제</sys:String>
+
+    <!-- 메시지 액션 -->
+    <sys:String x:Key="Str_EditMessage">메시지 수정</sys:String>
+    <sys:String x:Key="Str_Copy">복사</sys:String>
+    <sys:String x:Key="Str_Cancel">취소</sys:String>
+    <sys:String x:Key="Str_Send">전송</sys:String>
+
+    <!-- 디버그 콘솔 -->
+    <sys:String x:Key="Str_DebugConsole">DEBUG CONSOLE</sys:String>
+    <sys:String x:Key="Str_Clear">지우기</sys:String>
+
+    <!-- 상태 -->
+    <sys:String x:Key="Str_Ready">준비</sys:String>
+    <sys:String x:Key="Str_Responding">응답 중…</sys:String>
+    <sys:String x:Key="Str_Thinking">생각 중…</sys:String>
+    <sys:String x:Key="Str_Stopped">중지됨</sys:String>
+    <sys:String x:Key="Str_Error">오류</sys:String>
+    <sys:String x:Key="Str_SessionStarted">세션 시작됨</sys:String>
+
+    <!-- 입력창 -->
+    <sys:String x:Key="Str_FolderTooltip">작업 폴더 선택</sys:String>
+    <sys:String x:Key="Str_StopTooltip">응답 중단</sys:String>
+    <sys:String x:Key="Str_FolderNotSelected">폴더 선택 안 됨</sys:String>
+
+    <!-- 설정 창 -->
+    <sys:String x:Key="Str_Settings">설정</sys:String>
+    <sys:String x:Key="Str_Save">저장</sys:String>
+    <sys:String x:Key="Str_Browse">찾아보기</sys:String>
+
+    <!-- 설정 > User 패널 -->
+    <sys:String x:Key="Str_ClaudeCliPath">Claude CLI 경로</sys:String>
+    <sys:String x:Key="Str_ClaudePathHint">claude 실행 파일 경로 (기본값: claude)</sys:String>
+    <sys:String x:Key="Str_DefaultWorkDir">기본 작업 폴더</sys:String>
+    <sys:String x:Key="Str_DefaultWorkDirHint">새 대화 시작 시 기본으로 사용할 폴더</sys:String>
+    <sys:String x:Key="Str_LoginStatus">로그인 상태</sys:String>
+    <sys:String x:Key="Str_Logout">로그아웃</sys:String>
+    <sys:String x:Key="Str_Authenticated">인증됨</sys:String>
+    <sys:String x:Key="Str_NotAuthenticated">인증되지 않음</sys:String>
+    <sys:String x:Key="Str_LogoutConfirmTitle">로그아웃</sys:String>
+    <sys:String x:Key="Str_LogoutConfirmMsg">로그아웃하면 다음 실행 시 로그인이 필요합니다.&#x0a;계속할까요?</sys:String>
+    <sys:String x:Key="Str_DeleteChatTitle">대화 삭제</sys:String>
+    <sys:String x:Key="Str_DeleteChatMsg">'{0}' 대화를 삭제할까요?&#x0a;이 작업은 되돌릴 수 없습니다.</sys:String>
+
+    <!-- 설정 > Language 패널 -->
+    <sys:String x:Key="Str_UiLanguage">UI 언어</sys:String>
+    <sys:String x:Key="Str_AppliedImmediately">즉시 적용됩니다</sys:String>
+    <sys:String x:Key="Str_ChatFontSize">채팅 폰트 크기</sys:String>
+    <sys:String x:Key="Str_ChatFontSizeHint">채팅 메시지 영역의 기본 폰트 크기</sys:String>
+    <sys:String x:Key="Str_Font">폰트</sys:String>
+    <sys:String x:Key="Str_FontHint">채팅 및 코드 표시에 사용할 폰트</sys:String>
+
+</ResourceDictionary>
